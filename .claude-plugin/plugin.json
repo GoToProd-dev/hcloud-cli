@@ -1,0 +1,10 @@
+{
+  "name": "hcloud-cli",
+  "description": "Unofficial agent skill for the Hetzner Cloud CLI (hcloud), not affiliated with Hetzner: servers, firewalls, volumes, networks, load balancers, IPs, snapshots, DNS zones, storage boxes, and raw API calls.",
+  "version": "1.0.0",
+  "author": { "name": "GoToProd", "url": "https://github.com/GoToProd-dev" },
+  "homepage": "https://github.com/GoToProd-dev/hcloud-cli",
+  "repository": "https://github.com/GoToProd-dev/hcloud-cli",
+  "license": "MIT",
+  "keywords": ["hetzner", "hcloud", "cloud", "infrastructure", "devops", "skill"]
+}

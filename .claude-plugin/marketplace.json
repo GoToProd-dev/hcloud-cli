@@ -1,0 +1,18 @@
+{
+  "name": "gotoprod-hcloud",
+  "description": "GoToProd's unofficial Hetzner Cloud CLI (hcloud) skill. Not affiliated with Hetzner.",
+  "owner": {
+    "name": "GoToProd",
+    "url": "https://github.com/GoToProd-dev"
+  },
+  "plugins": [
+    {
+      "name": "hcloud-cli",
+      "source": "./",
+      "description": "Unofficial agent skill for the Hetzner Cloud CLI (hcloud), not affiliated with Hetzner: servers, firewalls, volumes, networks, load balancers, IPs, snapshots, DNS zones, storage boxes, and raw API calls.",
+      "version": "1.0.0",
+      "category": "infrastructure",
+      "tags": ["hetzner", "hcloud", "cloud", "infrastructure", "devops"]
+    }
+  ]
+}
